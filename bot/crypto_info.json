@@ -1,0 +1,27 @@
+{
+  "Bitcoin": {
+    "founder": "Satoshi Nakamoto",
+    "year": "2009",
+    "description": "Bitcoin is the first decentralized digital currency, allowing peer-to-peer transactions without intermediaries."
+  },
+  "Ethereum": {
+    "founder": "Vitalik Buterin",
+    "year": "2015",
+    "description": "Ethereum is a decentralized platform that runs smart contracts using the Ethereum Virtual Machine."
+  },
+  "Dogecoin": {
+    "founder": "Billy Markus and Jackson Palmer",
+    "year": "2013",
+    "description": "Dogecoin is a cryptocurrency that started as a meme and is now used for tipping and donations."
+  },
+  "Solana": {
+    "founder": "Anatoly Yakovenko",
+    "year": "2020",
+    "description": "Solana is a high-performance blockchain supporting scalable decentralized applications and crypto projects."
+  },
+  "Cardano": {
+    "founder": "Charles Hoskinson",
+    "year": "2017",
+    "description": "Cardano is a proof-of-stake blockchain platform for smart contracts, aiming to provide a more balanced ecosystem."
+  }
+}

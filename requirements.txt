@@ -1,0 +1,5 @@
+nltk
+telebot
+scikit-learn
+numpy
+joblib

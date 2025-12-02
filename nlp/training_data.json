@@ -1,0 +1,72 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi", "Hello", "Hey", "Hey bro", "Hey buddy", "Yo!", "Good morning", "Good evening",
+        "What's up?", "How are you?", "Sup?"
+      ],
+      "response": "Hey 👋! Ask me anything about crypto like price prediction, founder info, etc."
+    },
+    {
+      "tag": "get_info",
+      "patterns": [
+        "What is Bitcoin?", "Tell me about Ethereum", "Give me details about Dogecoin",
+        "Can you explain Solana?", "Tell me what Cardano is", "I want info about XRP",
+        "What does Litecoin do?", "What is the purpose of Bitcoin?", "Give me a summary of Ethereum",
+        "what is bitcoin", "tell me what bitcoin is", "give info about bitcoin"
+      ],
+      "response": "Sure! Here's what I found:"
+    },
+    {
+      "tag": "get_founder",
+      "patterns": [
+        "Who created Bitcoin?", "Who is the founder of Ethereum?", "Founder of Cardano?",
+        "Who made Dogecoin?", "Solana founder?", "When was XRP founded?", "Tell me the founder of Bitcoin",
+        "Who is behind Litecoin?", "Who developed Ethereum?"
+      ],
+      "response": "Let me fetch the founder details for you..."
+    },
+    {
+      "tag": "predict_price",
+      "patterns": [
+        "Predict Bitcoin price in 2030", "Future price of Ethereum", "What will be Dogecoin value next year?",
+        "Estimate price of XRP in 2025", "Tell me the price of Bitcoin in 2026",
+        "What will Bitcoin cost in 2035?", "How much will Ethereum be worth in 2028?",
+        "Predict the value of Solana in 2040", "Estimate how much Cardano will cost in 2033",
+        "Give prediction for Dogecoin price", "Can you predict the price of Bitcoin in 2027?",
+        "Bitcoin price prediction for 2030", "price of bitcoin", "what is the price of bitcoin",
+        "can you tell me bitcoin price", "what is the price of bitcoin in 2026",
+        "what could be the price of ethereum", "estimate bitcoin's price in 2040",
+        "how much will cardano be worth", "how much solana in 2029"
+      ],
+      "response": "Let me run the prediction model..."
+    },
+    {
+      "tag": "get_price",
+      "patterns": [
+        "Current price of Bitcoin", "What's the price of Ethereum now?",
+        "Tell me current value of Dogecoin", "Latest price of Solana",
+        "How much is Cardano worth today?", "Price of Litecoin right now",
+        "Live price of XRP", "Show me real-time Bitcoin price"
+      ],
+      "response": "I'll check the latest data for you (feature coming soon!)"
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks", "Thank you", "Appreciate it", "Thanks a lot", "Good work",
+        "Thanks buddy", "Awesome bot", "You're helpful", "Cheers"
+      ],
+      "response": "You're welcome, Mani buddy! 🚀"
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye", "Goodbye", "See you later", "Catch you later",
+        "Talk to you soon", "Bye bot", "I'm done", "End chat"
+      ],
+      "response": "Catch you later 👋! Stay invested 🚀"
+    }
+  ]
+}
